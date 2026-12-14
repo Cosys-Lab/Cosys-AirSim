@@ -1,5 +1,7 @@
 # Build Cosys-AirSim on Linux from Source
 
+> Cosys-AirSim for Unreal Engine 5.8 is also available as a plugin on [Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512), without building from source. For Unreal Engine 5.2.1 you build it from source as described here.
+
 The current recommended and tested environment is **Ubuntu 24.04 LTS**. Theoretically, you can build on other distros as well, but we haven't tested it.
 
 ## Install Compiler Toolchain
