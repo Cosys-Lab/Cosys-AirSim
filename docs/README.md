@@ -15,7 +15,7 @@ For the latest stable and maintained build for a recent Unreal Engine see the [m
 This branch has the same features, API, settings, plugin layout and asset names as the [main branch](https://github.com/Cosys-Lab/Cosys-AirSim/tree/main) for Unreal Engine , and the same documentation. The differences are:
 
 - It uses Unreal Engine 5.2.1, built with Visual Studio 2022 and an MSVC toolset older than 14.40 on Windows (see [Install from source - Windows](docs/install_windows.md)).
-- It is not available on Fab. The [Fab plugin](https://cosys-lab.github.io/Cosys-AirSim/fab_getting_started/) is only for newer releases of UE.
+- It is not available on Fab. The [Cosys-AirSim plugin on Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512) is only for Unreal Engine 5.8.
 - Nanite skeletal meshes are not supported by the annotation and instance segmentation system (see [Annotation](docs/annotation.md)).
 - A few settings need newer engine features and are ignored: light `IntensityUnit` `2` (EV, see [Lights](docs/lights.md)) and the camera setting `DepthOfFieldUseHairDepth` (see [Settings](docs/settings.md)).
 - No packaged binaries of Blocks or the plugin are released for 5.2.1 and you have to build from source. 
@@ -85,7 +85,7 @@ Some more details on our changes can be found in the [changelog](https://github.
 
 ## How to Get It
 #### Install from FAB
-The Fab plugin is only available for Unreal Engine 5.8, see the [main branch](https://github.com/Cosys-Lab/Cosys-AirSim/tree/main) and [Getting started with the Fab plugin](https://cosys-lab.github.io/Cosys-AirSim/fab_getting_started/).
+The [Cosys-AirSim plugin on Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512) is only available for Unreal Engine 5.8, see the [main branch](https://github.com/Cosys-Lab/Cosys-AirSim/tree/main) and [Getting started with the Fab plugin](https://cosys-lab.github.io/Cosys-AirSim/fab_getting_started/).
 #### Download and run from packaged binary - Windows/Linux
 * [Download and run it](https://cosys-lab.github.io/Cosys-AirSim/run_packaged)
 #### Download and install from precompiled plugin - Windows/Linux
