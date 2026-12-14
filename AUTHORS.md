@@ -4,7 +4,7 @@ AirSim was originally created by [Shital Shah](https://github.com/sytelus) durin
 
 [Chris Lovett](https://github.com/lovettchris), another original author, contributed the MavLink communication library, PX4 related components, Settings system, build system, several important bug fixes and so on.
 
-List of all contributors since our first release in February 2017 can be [found here](https://github.com/Microsoft/AirSim/graphs/contributors).
+List of all contributors since first release of the original AirSim in February 2017 can be [found here](https://github.com/Microsoft/AirSim/graphs/contributors).
 
 Afterwards, Cosys-Lab researchers have started to add new features and improvements to AirSim. The following publications are the result of this work:
 
@@ -17,10 +17,7 @@ Afterwards, Cosys-Lab researchers have started to add new features and improveme
   booktitle={2023 Annual Modeling and Simulation Conference (ANNSIM)}, 
   title={COSYS-AIRSIM: A Real-Time Simulation Framework Expanded for Complex Industrial Applications}, 
   year={2023},
-  volume={},
-  number={},
-  pages={37-48},
-  doi={}}
+  doi={https://doi.org/10.48550/arXiv.2303.13381}}
 ```
 
 - [Physical LiDAR Simulation in Real-Time Engine](https://arxiv.org/abs/2208.10295)
@@ -30,8 +27,6 @@ Afterwards, Cosys-Lab researchers have started to add new features and improveme
   booktitle={2022 IEEE Sensors}, 
   title={Physical LiDAR Simulation in Real-Time Engine}, 
   year={2022},
-  volume={},
-  number={},
   pages={1-4},
   doi={10.1109/SENSORS52175.2022.9967197}}
 }

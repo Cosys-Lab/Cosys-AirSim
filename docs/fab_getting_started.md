@@ -1,6 +1,6 @@
 # Getting Started with the Fab Plugin
 
-This page is for users who installed Cosys-AirSim from [Fab](https://www.fab.com/). It takes you from installing the plugin to flying a drone with a Python script in about 15 minutes. The rest of this documentation describes every feature in detail and links are given at the end of each step.
+This page is for users who installed Cosys-AirSim from Fab ([Cosys-AirSim on Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512)). It takes you from installing the plugin to flying a drone with a Python script in about 15 minutes. The rest of this documentation describes every feature in detail and links are given at the end of each step.
 
 ## What is Cosys-AirSim?
 
@@ -35,7 +35,7 @@ The simulation itself (vehicle physics, sensor models, the API server) is in the
 
 ## Step 1: Install the plugin
 
-1. In the Epic Games Launcher, open **Fab Library**, find **Cosys-AirSim** and click **Install to Engine**. 
+1. Add [Cosys-AirSim on Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512) to your library. In the Epic Games Launcher, open **Fab Library**, find **Cosys-AirSim** and click **Install to Engine**. 
 2. Open your project, or create a new one (any template works, Blueprint or C++, for example the *Blank* or *Third Person* template).
 3. Open **Edit > Plugins**, search for **Cosys-AirSim**, tick **Enabled** and restart the editor when asked. Chaos Vehicles is enabled with it.
 
