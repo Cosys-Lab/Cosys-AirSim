@@ -78,7 +78,7 @@ Some more details on our changes can be found in the [changelog](https://github.
 
 ## How to Get It
 #### Install from FAB
-Installed Cosys-AirSim from Fab? Start with [Getting started with the Fab plugin](https://cosys-lab.github.io/Cosys-AirSim/fab_getting_started/).
+Cosys-AirSim for Unreal Engine 5.8 is available as a plugin on Fab: [Cosys-AirSim on Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512). Installed it from Fab? Start with [Getting started with the Fab plugin](https://cosys-lab.github.io/Cosys-AirSim/fab_getting_started/).
 #### Download and run from packaged binary - Windows/Linux
 * [Download and run it](https://cosys-lab.github.io/Cosys-AirSim/run_packaged)
 #### Download and install from precompiled plugin - Windows/Linux

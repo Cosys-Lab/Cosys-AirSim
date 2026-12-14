@@ -1,5 +1,7 @@
 # Build Cosys-AirSim on Windows from Source
 
+> You do not need to build from source to use Cosys-AirSim in your own Unreal Engine 5.8 project: it is also available as a plugin on [Fab](https://www.fab.com/listings/24c451fb-82dd-4754-ab03-af474f4c7512). See [Getting started with the Fab plugin](fab_getting_started.md).
+
 ## Install Unreal Engine
 1. [Download](https://www.unrealengine.com/download) the Epic Games Launcher. While the Unreal Engine is open source and free to download, registration is still required.
 2. Run the Epic Games Launcher, open the `Unreal Engine` tab on the left pane.
